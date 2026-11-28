@@ -1,0 +1,85 @@
+services:
+  # 1. PostgreSQL Database with Vector Search
+  db:
+    image: pgvector/pgvector:pg16
+    container_name: attendance_pgvector_db
+    restart: always
+    command: ["postgres", "-c", "max_connections=250", "-c", "shared_buffers=512MB", "-c", "work_mem=16MB", "-c", "maintenance_work_mem=128MB"]
+    env_file:
+      - ./backend/.env
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+      - ./backend/init.sql:/docker-entrypoint-initdb.d/init.sql
+    ports:
+      - "${POSTGRES_EXTERNAL_PORT:-5433}:5432"
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U postgres -d attendance_db"]
+      interval: 5s
+      timeout: 5s
+      retries: 5
+
+  # 2. FastAPI AI Inference Service (SCRFD + ArcFace, GPU required)
+  api:
+    build:
+      context: ./backend
+      dockerfile: Dockerfile.gpu
+    container_name: attendance_fastapi_server
+    restart: always
+    gpus: all
+    depends_on:
+      db:
+        condition: service_healthy
+      redis:
+        condition: service_healthy
+    env_file:
+      - ./backend/.env
+    environment:
+      REQUIRE_GPU: "1"
+      INFERENCE_PROVIDERS: CUDAExecutionProvider,CPUExecutionProvider
+      REDIS_URL: redis://redis:6379/0
+      GUNICORN_WORKERS: "8"
+      GUNICORN_THREADS: "2"
+      DB_POOL_MAX: "25"
+    volumes:
+      - ./backend/app:/workspace/app
+      - ./backend/tests:/workspace/tests
+      - ./backend/storage:/workspace/storage
+    ports:
+      - "${API_BIND_ADDRESS:-0.0.0.0}:${API_PORT:-8000}:8000"
+    healthcheck:
+      test: ["CMD-SHELL", "curl -fsS http://localhost:8000/health || exit 1"]
+      interval: 15s
+      timeout: 10s
+      retries: 5
+
+  # Public entry point for phones, emulators, and browser clients.
+  nginx:
+    image: nginx:1.27-alpine
+    container_name: attendance_nginx
+    restart: always
+    depends_on:
+      api:
+        condition: service_healthy
+    volumes:
+      - ./nginx/default.conf:/etc/nginx/nginx.conf:ro
+    ports:
+      # Expose on 0.0.0.0 so phones on LAN and emulators can reach Nginx
+      - "${NGINX_BIND_ADDRESS:-0.0.0.0}:${NGINX_PORT:-8080}:80"
+
+  redis:
+    image: redis:7-alpine
+    container_name: attendance_redis
+    restart: always
+    command: ["redis-server", "--appendonly", "yes", "--appendfsync", "everysec", "--maxmemory", "2gb", "--maxmemory-policy", "allkeys-lru", "--tcp-backlog", "65535", "--timeout", "0", "--tcp-keepalive", "300"]
+    volumes:
+      - redisdata:/data
+    healthcheck:
+      test: ["CMD", "redis-cli", "ping"]
+      interval: 5s
+      timeout: 3s
+      retries: 5
+
+volumes:
+  pgdata:
+  insightface_models:
+  redisdata:

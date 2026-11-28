@@ -1,0 +1,35 @@
+{
+  "expo": {
+    "name": "Pratyaksh",
+    "slug": "userprime",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "newArchEnabled": false,
+    "userInterfaceStyle": "light",
+    "icon": "./assets/pratyaksha-logo.jpg",
+    "splash": {
+      "image": "./assets/pratyaksha-logo.jpg",
+      "resizeMode": "contain",
+      "backgroundColor": "#F8FBFC"
+    },
+    "android": {
+      "package": "com.attendai.mobile",
+      "permissions": [
+        "android.permission.CAMERA",
+        "android.permission.RECORD_AUDIO"
+      ]
+    },
+    "plugins": [
+      "expo-asset",
+      "expo-font",
+      "expo-camera",
+      "expo-image-picker"
+    ],
+    "extra": {
+      "eas": {
+        "projectId": "ab6b6b1e-8b2c-44ee-a448-6f3a05800d91"
+      }
+    },
+    "owner": "sachinmaurya6590"
+  }
+}

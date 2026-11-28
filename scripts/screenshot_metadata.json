@@ -1,0 +1,386 @@
+{
+  "fig10_admin_command_center": {
+    "role": "Administrator",
+    "module": "ADMIN // COMMAND CENTER",
+    "action_badge": "LIVE ACTION: Monitoring Live Compliance",
+    "title": "Campus Command Center & Compliance Telemetry",
+    "features": [
+      [
+        "Live Compliance Meter",
+        "Tracks real-time faculty compliance (83% status, 15/18 classes submitted), highlighting pending lectures."
+      ],
+      [
+        "Institutional Metric Cards",
+        "Instant breakdown of active instructors (3), classes today (18), and pending review sessions (3)."
+      ],
+      [
+        "Central Hub Navigation",
+        "Immediate shortcuts to Faculty Feed, Faculty Roster, Overdue Alerts, and Biometric Logs."
+      ],
+      [
+        "Real-Time Telemetry",
+        "Live WebSocket connection continuously refreshing compliance data as sessions are finalized."
+      ]
+    ]
+  },
+  "fig11_admin_faculty_monitor": {
+    "role": "Administrator",
+    "module": "ADMIN // SUPERVISION",
+    "action_badge": "LIVE ACTION: Inspecting Concurrent Sessions",
+    "title": "Faculty Live Feed & Classroom Monitoring",
+    "features": [
+      [
+        "Concurrent Lecture Supervision",
+        "Monitors 18 simultaneous university lectures with live auto-incrementing headcounts."
+      ],
+      [
+        "Grand University Assemblies",
+        "344 scholars verified in Mahakal Central Auditorium Universal Human Values assembly."
+      ],
+      [
+        "Dynamic Session State",
+        "Visual state chips differentiating active 'In Progress' sessions from completed 'Marked' classes."
+      ],
+      [
+        "Direct Drill-Down",
+        "Single tap allows administrators to view session details or open historical attendance records."
+      ]
+    ]
+  },
+  "fig12_admin_broadcast_hub": {
+    "role": "Administrator",
+    "module": "ADMIN // BROADCAST ALERTS",
+    "action_badge": "LIVE ACTION: Dispatch Alert to ALL",
+    "title": "Role Broadcast Center & Campus Commands Hub",
+    "features": [
+      [
+        "Multi-Audience Targeting",
+        "Dispatch alerts to All Users, Students, Teachers, or Campus Visitors with one tap."
+      ],
+      [
+        "Granular Channels",
+        "Categories for Alert, Academic announcements, Campus updates, Security notices, and Attendance."
+      ],
+      [
+        "Real-Time Push Relay",
+        "Delivers notifications instantly to mobile status bars via high-speed WebSocket push relays."
+      ],
+      [
+        "Campus Commands Hub",
+        "Quick shortcuts to Add Faculty, Add Student, Academic Tree, and institutional audit reports."
+      ]
+    ]
+  },
+  "fig13_admin_visitor_directory": {
+    "role": "Administrator",
+    "module": "ADMIN // VISITOR CLEARANCE",
+    "action_badge": "LIVE ACTION: Reviewing Guest Directory",
+    "title": "Campus Visitors Directory & Turnstile Clearance",
+    "features": [
+      [
+        "Verified Guest Directory",
+        "Listing of campus visitors with serialized pass numbers (#VIS-20261115-0002) and photos."
+      ],
+      [
+        "Visit Categorization",
+        "Tracks visit slots for Academic Visits, Faculty Interviews, and Institutional Delegations."
+      ],
+      [
+        "Approval Status Pipeline",
+        "Real-time filters for Registered, Approved, and Checked-In guests with gate permissions."
+      ],
+      [
+        "Pre-Registration Action",
+        "Dedicated shortcut (+ PRE-REG) to enroll incoming institutional dignitaries and guest lecturers."
+      ]
+    ]
+  },
+  "fig14_admin_audit_privacy": {
+    "role": "Administrator",
+    "module": "ADMIN // PRIVACY & AUDIT LOGS",
+    "action_badge": "LIVE ACTION: Inspecting Biometric Audit Log",
+    "title": "Biometric Consent & Audit Log Privacy Controls",
+    "features": [
+      [
+        "Biometric Audit Log",
+        "Inspects live facial verification timestamps, match confidence percentages, and gate node logs."
+      ],
+      [
+        "Biometric Data Consent",
+        "Admin-level toggle regulating AI edge camera processing and privacy compliance."
+      ],
+      [
+        "Instant Scan Push Alerts",
+        "Configures real-time push notification broadcasts when attendance scans occur."
+      ],
+      [
+        "Restricted RBAC Access",
+        "Hidden from Student, Teacher, and Visitor roles; accessible exclusively by administrators."
+      ]
+    ]
+  },
+  "fig15_faculty_lecture_create": {
+    "role": "Faculty / Teacher",
+    "module": "FACULTY // SCHEDULING",
+    "action_badge": "LIVE ACTION: Create Attendance Session",
+    "title": "Dynamic Lecture Creation & Lab Allocation",
+    "features": [
+      [
+        "Academic Scope",
+        "Configures single-program lectures or cross-departmental combined assemblies."
+      ],
+      [
+        "Department Mapping",
+        "Tied directly to School of Technology and Department of Computer Sciences."
+      ],
+      [
+        "Venue Selection",
+        "Allocates Ramanujan Computer Lab (BIT Lab) with automated equipment checks."
+      ],
+      [
+        "Timetable Sync",
+        "Synchronizes lecture start time (09:00 AM) and end time (10:00 AM) with student timetables."
+      ]
+    ]
+  },
+  "fig16_faculty_live_marking": {
+    "role": "Faculty / Teacher",
+    "module": "FACULTY // LIVE ATTENDANCE",
+    "action_badge": "LIVE ACTION: Toggling Present State",
+    "title": "Interactive Attendance Marking & Real-Time Roster",
+    "features": [
+      [
+        "Instant Turnout KPI",
+        "Live header updates instantly: Present turns to 1, Absent turns to 9, Rate rises to 10%."
+      ],
+      [
+        "Dual-Toggle Controls",
+        "Instructors can click Present or Absent independently to override or confirm scholars."
+      ],
+      [
+        "Scholar Verification",
+        "Student card displays full name (Aditya Kumar), roll number (2626388), and reference photo."
+      ],
+      [
+        "Zero Proxy Guarantee",
+        "Every mark is stamped with instructor ID, GPS node, and millisecond timestamp."
+      ]
+    ]
+  },
+  "fig17_faculty_session_finalize": {
+    "role": "Faculty / Teacher",
+    "module": "FACULTY // SESSION FINALIZE",
+    "action_badge": "LIVE ACTION: Export Official PDF",
+    "title": "Session Finalization & Cryptographic PDF Report",
+    "features": [
+      [
+        "Roster Finalization",
+        "Finalizes the class session, sealing attendance records against further unauthorized changes."
+      ],
+      [
+        "Automated PDF Engine",
+        "Generates official university PDF sheet with course title, room name, date, and verified list."
+      ],
+      [
+        "Cryptographic Seal",
+        "Digital signature hash stamped on the report for external examination and university audits."
+      ],
+      [
+        "Instant Cloud Sync",
+        "Syncs finalized attendance records with the central PostgreSQL database and student portals."
+      ]
+    ]
+  },
+  "fig18_faculty_attendance_archive": {
+    "role": "Faculty / Teacher",
+    "module": "FACULTY // HISTORY & ARCHIVES",
+    "action_badge": "LIVE ACTION: Inspecting Past Rosters",
+    "title": "Faculty Attendance Archive & Historical Roster",
+    "features": [
+      [
+        "Historical Lecture Log",
+        "Chronological archive displaying course title (Major Project), date (Thu, Nov 12), and room."
+      ],
+      [
+        "Compliance Metrics",
+        "Displays verified scholars (5/10 scholars, 50% rate) with visual progress bar indicator."
+      ],
+      [
+        "View Full Roster",
+        "One-tap button to inspect the complete attendee roster and individual student timestamps."
+      ],
+      [
+        "Historical PDF Re-download",
+        "Allows faculty to re-export past attendance sheets at any time for departmental audits."
+      ]
+    ]
+  },
+  "fig19_faculty_digital_id": {
+    "role": "Faculty / Teacher",
+    "module": "FACULTY // DIGITAL CREDENTIALS",
+    "action_badge": "LIVE ACTION: Viewing Faculty QR Pass",
+    "title": "Official DSVV Faculty Digital Identity & QR Pass",
+    "features": [
+      [
+        "Official University Seal",
+        "Features Dev Sanskriti Vishwavidyalaya seal, motto 'Gyanam Brahma', and employee ID (DSVV/FAC/0913)."
+      ],
+      [
+        "Dynamic QR Code",
+        "High-entropy scannable QR pass for campus turnstiles, library entry, and faculty lounge access."
+      ],
+      [
+        "Campus QR Network",
+        "Mutual connection tool allowing teachers to establish verified connections with students and admins."
+      ],
+      [
+        "Offline Availability",
+        "Secure local caching ensures identity verification is accessible without active internet."
+      ]
+    ]
+  },
+  "fig20_student_timetable": {
+    "role": "Student",
+    "module": "STUDENT // TIMETABLE",
+    "action_badge": "LIVE ACTION: Inspecting Class Schedule",
+    "title": "Personalized Class Timetable & Room Routing",
+    "features": [
+      [
+        "Chronological Daily Schedule",
+        "Classes ordered by start time: 15:00-16:00 Class Attendance, 09:00-10:00 Lab 204."
+      ],
+      [
+        "Facility Location Tags",
+        "Distinct location chips: Narendra Computing Lab (MCA Lab), Lab 204, Pragyeshwar Mahakal."
+      ],
+      [
+        "Program Details",
+        "Curriculum breakdown displaying MCA semester - 3 and Department of Computer Sciences."
+      ],
+      [
+        "Live Sync",
+        "Real-time updates dynamically reflecting lecture time changes or room reassignments."
+      ]
+    ]
+  },
+  "fig21_student_attendance_telemetry": {
+    "role": "Student",
+    "module": "STUDENT // ATTENDANCE LOG",
+    "action_badge": "LIVE ACTION: Verifying Attendance Record",
+    "title": "Transparent Biometric Attendance Records",
+    "features": [
+      [
+        "Verified Record Log",
+        "Transparent log of personal sessions: MCA semester - 3 (Prabhat Pheri, Academic Dept)."
+      ],
+      [
+        "Verified Status Badge",
+        "Green 'Present' verification badge confirming biometric face recognition match."
+      ],
+      [
+        "Exact Clock Timestamp",
+        "Stamped with exact date and time (2026-10-11 \u2022 05:30 - 07:30) for dispute-free auditing."
+      ],
+      [
+        "Zero Manual Proxy",
+        "Anti-spoofing liveness ensures students are physically present before attendance is logged."
+      ]
+    ]
+  },
+  "fig22_student_digital_id": {
+    "role": "Student",
+    "module": "STUDENT // DIGITAL ID",
+    "action_badge": "LIVE ACTION: Viewing Student Identity Card",
+    "title": "Official DSVV Student Digital Identity Card",
+    "features": [
+      [
+        "Official Identity Card",
+        "Displays Dev Sanskriti Vishwavidyalaya seal, student name (Abhishek Maurya), and photo."
+      ],
+      [
+        "Academic Credentials",
+        "Lists Course: Master of Computer Application (Data Science), Roll No: 2525200, Validity 2025-2027."
+      ],
+      [
+        "Institutional Motto",
+        "Embossed university motto '\u091c\u094d\u091e\u093e\u0928\u0902 \u092c\u094d\u0930\u0939\u094d\u092e' (Knowledge is Supreme) with active credential status."
+      ],
+      [
+        "Dynamic QR Pass",
+        "Tap 'QR Pass' to reveal scannable encrypted barcode for campus turnstiles and library checkouts."
+      ]
+    ]
+  },
+  "fig23_student_qr_network": {
+    "role": "Student",
+    "module": "STUDENT // CAMPUS QR",
+    "action_badge": "LIVE ACTION: Tapping Scan QR",
+    "title": "Campus QR Network & Mutual Peer Connections",
+    "features": [
+      [
+        "Dual QR Operations",
+        "Option A: SCAN QR to check in at gates; Option B: VIEW MY QR to display credentials."
+      ],
+      [
+        "Mutual Connections",
+        "Tap 'Connections' to view verified classmates, instructors, and campus administrators."
+      ],
+      [
+        "Perimeter Clearance",
+        "Instant cryptographic token verification at campus turnstiles and departmental checkpoints."
+      ],
+      [
+        "High-Precision Scanner",
+        "Hardware camera scanner with autofocus and instant visual feedback on verified match."
+      ]
+    ]
+  },
+  "fig24_visitor_preregistration": {
+    "role": "Visitor / Guest",
+    "module": "VISITOR // BIOMETRIC CAPTURE",
+    "action_badge": "LIVE ACTION: Tapping Take Selfie",
+    "title": "3-Step Pre-Registration: Personal Info & Biometrics",
+    "features": [
+      [
+        "3-Step Guided Wizard",
+        "Step 1: Profile personal info -> Step 2: Visit Slot -> Step 3: Security Clearance."
+      ],
+      [
+        "Facial Photo Capture",
+        "Take Selfie or Upload Photo enables hands-free facial verification at campus perimeter gates."
+      ],
+      [
+        "Contact Records",
+        "Collects visitor full name (Dr. Rajesh Sharma), email identifier, and mobile number."
+      ],
+      [
+        "Edge AI Processing",
+        "Extracts L2-normalized 1536-dimensional face embedding for turnstile matching."
+      ]
+    ]
+  },
+  "fig25_visitor_turnstile_pass": {
+    "role": "Visitor / Guest",
+    "module": "VISITOR // TURNSTILE QR PASS",
+    "action_badge": "LIVE ACTION: Viewing Visitor QR Pass",
+    "title": "Digital Turnstile QR Pass & Mutual Networking",
+    "features": [
+      [
+        "Verified Campus Pass",
+        "Displays authenticated visitor QR pass ready for turnstile scanners and security guards."
+      ],
+      [
+        "Cross-Role Mutual Networking",
+        "Enables guests to scan and connect with host professors, faculty departments, or students."
+      ],
+      [
+        "Instant Turnstile Unlock",
+        "Triggering the turnstile QR scan activates motorized gates in under 200 milliseconds."
+      ],
+      [
+        "Encrypted Offline Display",
+        "Pass barcode is cached securely on the device, ensuring display even without cellular signal."
+      ]
+    ]
+  }
+}

@@ -1,0 +1,6 @@
+file '/home/aman-/web_world/face_recognition_attendance_system/scripts/video_temp/role_visitor/pad_00.wav'
+file '/home/aman-/web_world/face_recognition_attendance_system/scripts/video_temp/role_visitor/pad_01.wav'
+file '/home/aman-/web_world/face_recognition_attendance_system/scripts/video_temp/role_visitor/pad_02.wav'
+file '/home/aman-/web_world/face_recognition_attendance_system/scripts/video_temp/role_visitor/pad_03.wav'
+file '/home/aman-/web_world/face_recognition_attendance_system/scripts/video_temp/role_visitor/pad_04.wav'
+file '/home/aman-/web_world/face_recognition_attendance_system/scripts/video_temp/role_visitor/pad_05.wav'
